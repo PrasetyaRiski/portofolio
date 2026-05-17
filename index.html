@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portofolio pribadi Prasetya Riski Wa'afan, mahasiswa Teknik Informatika Universitas Muhammadiyah Ponorogo dan web developer pemula." />
+    <meta name="keywords" content="Prasetya Riski Wa'afan, portfolio, web developer, frontend, UI UX, Teknik Informatika" />
+    <meta name="author" content="Prasetya Riski Wa'afan" />
+    <title>Prasetya Riski Wa'afan | Web Developer Portfolio</title>
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%237c3aed'/%3E%3Ctext x='50' y='60' font-size='42' text-anchor='middle' fill='white' font-family='Arial, sans-serif' font-weight='700'%3EP%3C/text%3E%3C/svg%3E" />
+  </head>
+  <body class="bg-slate-50 text-slate-800 antialiased transition-colors duration-300 dark:bg-slate-950 dark:text-slate-100">
+    <header id="top" class="fixed inset-x-0 top-0 z-50 border-b border-slate-200/70 bg-white/85 backdrop-blur-md transition-colors duration-300 dark:border-slate-800 dark:bg-slate-950/85">
+      <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Navigasi utama">
+        <a href="#top" class="group flex items-center gap-3" aria-label="Kembali ke bagian utama">
+          <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-violet-600 font-bold text-white shadow-soft shadow-violet-500/20 transition-transform duration-300 group-hover:scale-105">P</span>
+          <span class="font-semibold tracking-tight text-slate-900 dark:text-white">Prasetya Riski</span>
+        </a>
+
+        <div class="hidden items-center gap-7 md:flex">
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#certificates">Certificates</a>
+          <a class="nav-link" href="#experience">Experience</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <button id="theme-toggle" class="rounded-full border border-slate-200 bg-white p-2.5 text-slate-700 shadow-sm transition hover:-translate-y-0.5 hover:border-violet-300 hover:text-violet-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-violet-500" type="button" aria-label="Ubah mode terang atau gelap">
+            <svg id="theme-icon-sun" class="hidden h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3v1.5m0 15V21m9-9h-1.5M4.5 12H3m15.364 6.364-1.06-1.06M6.696 6.696l-1.06-1.06m12.728 0-1.06 1.06M6.696 17.304l-1.06 1.06M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0Z" />
+            </svg>
+            <svg id="theme-icon-moon" class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" />
+            </svg>
+          </button>
+
+          <button id="menu-button" class="rounded-full border border-slate-200 bg-white p-2.5 text-slate-700 shadow-sm transition hover:border-violet-300 hover:text-violet-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 md:hidden" type="button" aria-label="Buka menu navigasi" aria-expanded="false">
+            <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white px-5 py-4 dark:border-slate-800 dark:bg-slate-950 md:hidden">
+        <div class="mx-auto grid max-w-6xl gap-3">
+          <a class="mobile-link" href="#about">About</a>
+          <a class="mobile-link" href="#skills">Skills</a>
+          <a class="mobile-link" href="#projects">Projects</a>
+          <a class="mobile-link" href="#certificates">Certificates</a>
+          <a class="mobile-link" href="#experience">Experience</a>
+          <a class="mobile-link" href="#contact">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="relative isolate overflow-hidden px-5 pb-20 pt-32 lg:px-8 lg:pb-28 lg:pt-40">
+        <div class="absolute -top-24 right-0 -z-10 h-80 w-80 rounded-full bg-violet-300/30 blur-3xl dark:bg-violet-700/20"></div>
+        <div class="absolute left-0 top-48 -z-10 h-72 w-72 rounded-full bg-sky-300/30 blur-3xl dark:bg-sky-700/20"></div>
+
+        <div class="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
+          <div class="reveal">
+            <p class="mb-5 inline-flex rounded-full border border-violet-200 bg-violet-50 px-4 py-2 text-sm font-medium text-violet-700 dark:border-violet-800 dark:bg-violet-950/60 dark:text-violet-300">
+              Frontend Web Development · UI/UX Design
+            </p>
+            <h1 class="max-w-3xl text-4xl font-bold leading-tight tracking-tight text-slate-950 dark:text-white sm:text-5xl lg:text-6xl">
+              Hi, I’m <span class="text-violet-600 dark:text-violet-400">Prasetya Riski Wa'afan</span>
+            </h1>
+            <h2 class="mt-5 text-xl font-semibold text-slate-700 dark:text-slate-300 sm:text-2xl">
+              Web Developer & Informatics Student
+            </h2>
+            <p class="mt-5 max-w-2xl text-base leading-8 text-slate-600 dark:text-slate-300 sm:text-lg">
+              Saya membangun website yang responsif, fungsional, dan nyaman digunakan. Portofolio ini menampilkan minat saya pada pengembangan frontend, desain antarmuka, dan pengalaman pengguna.
+            </p>
+
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a href="#projects" class="btn-primary">Lihat Proyek</a>
+              <a href="#contact" class="btn-secondary">Hubungi Saya</a>
+            </div>
+
+            <div class="mt-10 grid max-w-xl grid-cols-3 gap-4">
+              <div class="stat-card">
+                <strong>3+</strong>
+                <span>Project Dummy</span>
+              </div>
+              <div class="stat-card">
+                <strong>8</strong>
+                <span>Core Skills</span>
+              </div>
+              <div class="stat-card">
+                <strong>100%</strong>
+                <span>Responsive</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal relative mx-auto w-full max-w-md">
+            <div class="absolute -left-5 top-10 h-20 w-20 rounded-3xl bg-sky-400/30 blur-xl"></div>
+            <div class="absolute -right-4 bottom-12 h-28 w-28 rounded-full bg-violet-500/25 blur-xl"></div>
+            <div class="relative rounded-[2rem] border border-slate-200 bg-white p-6 shadow-soft dark:border-slate-800 dark:bg-slate-900">
+              <div class="rounded-[1.5rem] bg-gradient-to-br from-violet-600 via-indigo-500 to-sky-500 p-1">
+                <div class="rounded-[1.35rem] bg-white p-6 dark:bg-slate-950">
+                  <div class="mx-auto flex h-52 w-52 items-center justify-center rounded-full bg-gradient-to-br from-violet-100 to-sky-100 dark:from-violet-950 dark:to-sky-950">
+                    <div class="flex h-36 w-36 items-center justify-center rounded-[2rem] bg-white text-6xl font-bold text-violet-600 shadow-soft dark:bg-slate-900 dark:text-violet-300">
+                      P
+                    </div>
+                  </div>
+                  <div class="mt-6 rounded-2xl border border-slate-200 p-4 dark:border-slate-800">
+                    <p class="text-sm font-medium text-slate-500 dark:text-slate-400">Currently learning</p>
+                    <p class="mt-1 font-semibold text-slate-900 dark:text-white">Frontend Development & UI/UX Design</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-5 grid grid-cols-2 gap-4">
+                <div class="rounded-2xl bg-violet-50 p-4 dark:bg-violet-950/40">
+                  <p class="text-sm text-violet-700 dark:text-violet-300">Focus</p>
+                  <p class="font-semibold">Responsive Web</p>
+                </div>
+                <div class="rounded-2xl bg-sky-50 p-4 dark:bg-sky-950/40">
+                  <p class="text-sm text-sky-700 dark:text-sky-300">Tool</p>
+                  <p class="font-semibold">Figma</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="section-heading reveal">
+          <p class="section-kicker">About</p>
+          <h2>Tentang Saya</h2>
+          <p>
+            Saya berfokus pada proses belajar yang terarah, membangun tampilan website yang rapi, dan memahami kebutuhan pengguna sejak tahap perancangan.
+          </p>
+        </div>
+
+        <div class="reveal grid gap-6 rounded-[2rem] border border-slate-200 bg-white p-6 shadow-soft dark:border-slate-800 dark:bg-slate-900 lg:grid-cols-[0.9fr_1.1fr] lg:p-8">
+          <div class="rounded-[1.5rem] bg-gradient-to-br from-violet-50 to-sky-50 p-6 dark:from-violet-950/40 dark:to-sky-950/40">
+            <p class="text-sm font-semibold uppercase tracking-[0.2em] text-violet-600 dark:text-violet-300">Profile</p>
+            <h3 class="mt-3 text-2xl font-bold text-slate-950 dark:text-white">Mahasiswa Teknik Informatika</h3>
+            <p class="mt-4 leading-7 text-slate-600 dark:text-slate-300">
+              Universitas Muhammadiyah Ponorogo menjadi tempat saya mengembangkan dasar keilmuan, latihan berpikir sistematis, dan kemampuan teknis di bidang teknologi informasi.
+            </p>
+          </div>
+          <div class="flex items-center">
+            <p class="text-base leading-8 text-slate-600 dark:text-slate-300">
+              Saya adalah mahasiswa Teknik Informatika Universitas Muhammadiyah Ponorogo yang memiliki minat pada pengembangan website, desain antarmuka, dan pengalaman pengguna. Dalam proses belajar, saya berupaya membangun website yang tidak hanya terlihat menarik, tetapi juga mudah digunakan, responsif di berbagai perangkat, dan memiliki struktur kode yang jelas. Saya percaya bahwa website yang baik lahir dari perpaduan antara desain yang sederhana, fungsi yang tepat, dan perhatian terhadap detail.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Skills</p>
+          <h2>Keahlian Utama</h2>
+          <p>Skill berikut menjadi fondasi saya dalam membuat website statis yang modern, ringan, dan nyaman digunakan.</p>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="skill-card reveal">HTML</article>
+          <article class="skill-card reveal">CSS</article>
+          <article class="skill-card reveal">JavaScript</article>
+          <article class="skill-card reveal">Tailwind CSS</article>
+          <article class="skill-card reveal">UI/UX Design</article>
+          <article class="skill-card reveal">Responsive Design</article>
+          <article class="skill-card reveal">GitHub</article>
+          <article class="skill-card reveal">Figma</article>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Projects</p>
+          <h2>Proyek Pilihan</h2>
+          <p>Beberapa contoh proyek realistis untuk membangun personal branding sebagai web developer pemula.</p>
+        </div>
+
+        <div class="reveal mb-8 flex flex-wrap justify-center gap-3" aria-label="Filter proyek">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="website">Website</button>
+          <button class="filter-btn" type="button" data-filter="ui-design">UI Design</button>
+        </div>
+
+        <div id="project-list" class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <article class="project-card reveal" data-category="website">
+            <div class="project-visual">01</div>
+            <div class="project-content">
+              <p class="project-category">Website</p>
+              <h3>Website Portofolio Pribadi</h3>
+              <p>Website single page untuk menampilkan profil, skill, proyek, sertifikat, pengalaman, dan kontak secara profesional.</p>
+              <div class="tag-list">
+                <span>HTML</span><span>Tailwind</span><span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" aria-label="Live Demo Website Portofolio Pribadi">Live Demo</a>
+                <a href="#" aria-label="GitHub Website Portofolio Pribadi">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="website">
+            <div class="project-visual">02</div>
+            <div class="project-content">
+              <p class="project-category">Website</p>
+              <h3>Landing Page Produk Digital</h3>
+              <p>Landing page sederhana untuk memperkenalkan produk digital dengan tampilan modern, CTA jelas, dan layout responsif.</p>
+              <div class="tag-list">
+                <span>HTML</span><span>CSS</span><span>Responsive</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" aria-label="Live Demo Landing Page Produk Digital">Live Demo</a>
+                <a href="#" aria-label="GitHub Landing Page Produk Digital">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ui-design">
+            <div class="project-visual">03</div>
+            <div class="project-content">
+              <p class="project-category">UI Design</p>
+              <h3>Website Profil Organisasi Mahasiswa</h3>
+              <p>Konsep desain website profil organisasi mahasiswa yang memuat informasi, kegiatan, struktur, dan kontak organisasi.</p>
+              <div class="tag-list">
+                <span>Figma</span><span>UI/UX</span><span>Prototype</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" aria-label="Live Demo Website Profil Organisasi Mahasiswa">Live Demo</a>
+                <a href="#" aria-label="GitHub Website Profil Organisasi Mahasiswa">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="certificates" class="section">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Certificates</p>
+          <h2>Sertifikat</h2>
+          <p>Daftar ini menggunakan data dummy yang dapat diganti dengan sertifikat asli ketika sudah tersedia.</p>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="certificate-card reveal">
+            <p>Certificate</p>
+            <h3>HTML & CSS</h3>
+            <span>Basic Web Structure</span>
+          </article>
+          <article class="certificate-card reveal">
+            <p>Certificate</p>
+            <h3>JavaScript Dasar</h3>
+            <span>Interactive Website</span>
+          </article>
+          <article class="certificate-card reveal">
+            <p>Certificate</p>
+            <h3>UI/UX Design</h3>
+            <span>User Interface</span>
+          </article>
+          <article class="certificate-card reveal">
+            <p>Certificate</p>
+            <h3>Web Development</h3>
+            <span>Frontend Project</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Experience</p>
+          <h2>Pengalaman & Aktivitas</h2>
+          <p>Timeline sederhana tentang proses belajar dan aktivitas yang mendukung perkembangan saya sebagai web developer pemula.</p>
+        </div>
+
+        <div class="mx-auto max-w-3xl">
+          <div class="timeline-item reveal">
+            <span></span>
+            <div>
+              <h3>Mahasiswa Teknik Informatika — Universitas Muhammadiyah Ponorogo</h3>
+              <p>Mempelajari dasar teknologi informasi, pemrograman, dan pengembangan perangkat lunak.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span></span>
+            <div>
+              <h3>Belajar dan mengembangkan proyek web mandiri</h3>
+              <p>Membuat latihan website statis untuk meningkatkan pemahaman struktur halaman, styling, dan interaksi dasar.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span></span>
+            <div>
+              <h3>Mendesain antarmuka website menggunakan Figma</h3>
+              <p>Membuat rancangan visual sederhana sebelum masuk ke tahap implementasi kode.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span></span>
+            <div>
+              <h3>Menjelajahi frontend development dan responsive design</h3>
+              <p>Mempelajari cara membangun tampilan yang konsisten pada desktop, tablet, dan mobile.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Contact</p>
+          <h2>Mari Terhubung</h2>
+          <p>Saya terbuka untuk diskusi proyek, kolaborasi, atau berbagi pengalaman belajar di bidang pengembangan website.</p>
+        </div>
+
+        <div class="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+          <div class="reveal rounded-[2rem] border border-slate-200 bg-white p-6 shadow-soft dark:border-slate-800 dark:bg-slate-900 lg:p-8">
+            <h3 class="text-2xl font-bold text-slate-950 dark:text-white">Hubungi Saya</h3>
+            <p class="mt-4 leading-7 text-slate-600 dark:text-slate-300">
+              Gunakan tombol berikut untuk mengganti tautan menuju email, GitHub, LinkedIn, atau Instagram. Semua link masih berupa placeholder agar mudah disesuaikan.
+            </p>
+
+            <div class="mt-6 grid gap-3 sm:grid-cols-2">
+              <a class="contact-link" href="mailto:prasetya@example.com">Email</a>
+              <a class="contact-link" href="https://github.com/username" target="_blank" rel="noreferrer">GitHub</a>
+              <a class="contact-link" href="https://linkedin.com/in/username" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a class="contact-link" href="https://instagram.com/username" target="_blank" rel="noreferrer">Instagram</a>
+            </div>
+          </div>
+
+          <form id="contact-form" class="reveal rounded-[2rem] border border-slate-200 bg-white p-6 shadow-soft dark:border-slate-800 dark:bg-slate-900 lg:p-8" novalidate>
+            <div class="grid gap-5">
+              <div>
+                <label class="form-label" for="name">Nama</label>
+                <input class="form-input" id="name" name="name" type="text" placeholder="Masukkan nama Anda" autocomplete="name" />
+                <p class="error-message" data-error-for="name"></p>
+              </div>
+              <div>
+                <label class="form-label" for="email">Email</label>
+                <input class="form-input" id="email" name="email" type="email" placeholder="nama@email.com" autocomplete="email" />
+                <p class="error-message" data-error-for="email"></p>
+              </div>
+              <div>
+                <label class="form-label" for="message">Pesan</label>
+                <textarea class="form-input min-h-32 resize-y" id="message" name="message" placeholder="Tulis pesan Anda"></textarea>
+                <p class="error-message" data-error-for="message"></p>
+              </div>
+              <button class="btn-primary w-full justify-center" type="submit">Kirim Pesan</button>
+              <p id="form-status" class="hidden rounded-2xl bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300"></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-200 bg-white px-5 py-8 text-center dark:border-slate-800 dark:bg-slate-950">
+      <p class="text-sm text-slate-500 dark:text-slate-400">
+        © <span id="current-year"></span> Prasetya Riski Wa'afan. Built with Vite, Tailwind CSS, and Vanilla JavaScript.
+      </p>
+    </footer>
+
+    <button id="back-to-top" class="fixed bottom-6 right-6 hidden rounded-full bg-violet-600 p-3 text-white shadow-soft transition hover:-translate-y-1 hover:bg-violet-700" type="button" aria-label="Kembali ke atas">
+      <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="m5 15 7-7 7 7" />
+      </svg>
+    </button>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
